@@ -255,6 +255,7 @@ module.exports = class soundtouchsocket extends require('node:events').EventEmit
             case 'DEEZER':
             case 'STORED_MUSIC':
             case 'TUNEIN':
+            case 'RADIO_BROWSER':
                 object.track = data.track;
                 object.artist = data.artist;
                 object.album = data.album;
