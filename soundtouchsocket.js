@@ -262,6 +262,10 @@ module.exports = class soundtouchsocket extends require('node:events').EventEmit
                 object.station = data.stationName;
                 if (data.art && data.art._) {
                     object.art = data.art._;
+                } else if (data.ContentItem && data.ContentItem.containerArt) {
+                    // AfterTouch keeps station artwork on the played ContentItem.
+                    // xml2js uses explicitArray: false, so containerArt is a string.
+                    object.art = data.ContentItem.containerArt;
                 }
                 if (data.genre) {
                     object.genre = data.genre;
