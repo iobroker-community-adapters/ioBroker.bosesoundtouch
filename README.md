@@ -101,6 +101,7 @@ Soundtouch Application itself.
 ### 0.11.0 (2024-04-03)
 * (mcm1957) Adapter requires node.js 18 and js-controller >= 5 now
 * (mcm1957) Testing has been changed to support node 18 and 20
+* (mcm1957) Dependencies have been updated
 
 ### 0.10.3 (2022-06-17)
 * (Apollon77) Fix crash case reported by Sentry
@@ -117,8 +118,7 @@ Copyright (c) 2019-2022 SwedishChef <swedish.chef@gmx.at>
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
+of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
 The above copyright notice and this permission notice shall be included in all
