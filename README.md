@@ -77,6 +77,7 @@ Soundtouch Application itself.
 ## Changelog
 
 ### **WORK IN PROGRESS**
+- (Cokie0088) Now playing info and station artwork are now provided for Radio Browser streams
 - (copilot) Adapter requires node.js >= 22.19.0 now
 <!--
     Placeholder for the next version (at the beginning of the line):
